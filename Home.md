@@ -26,7 +26,7 @@ The default messages.yml can be viewed in the code section of this repo.
 - DO NOT change any of the identifier keys, if you do, there will be errors and the plugin will not work.
 - Certain messages can use the provided placeholders, which are explained in the messages file.
 
-### COMMANDS and PERMISSIONS:
+### COMMANDS, PERMISSIONS and USAGE:
 
 EXPbank only has three commands
 
@@ -47,3 +47,11 @@ Permissions:
 
 - **exp.use**: Includes all permissions except for: **exp.command.use** & **exp.command.reload**
 
+Usage:
+
+To make a EXPBank sign, just write [exp] or [expbank] on the top line of a sign.  
+
+The sign will change to the colored [EXPBank] sign, and will be usable by right clicking it.  
+
+
+To remove a EXPBank sign, just look at the sign you want to remove, and type /xpremove. This will removed the text from the top line of the sign, and allow the player to break it.
