@@ -13,6 +13,9 @@ _**Note:**_ EXPBank requires Java 8 for use.
 
 ### CONFIGURATION:
 
-The default config.yml can be viewed here: 
+The default config.yml can be viewed here: [config.yml]( EXPBank/config.yml )
+
+- You can use &0 type Minecraft color codes for all of your display names.
+- When entering the display item they you choose, use the correct Minecraft names from [here]( EXPBank/MinecraftItems ).
 
 
