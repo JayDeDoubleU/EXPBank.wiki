@@ -40,8 +40,8 @@ Permissions:
 - **exp.sign.use**: _Access to use EXPBank signs._
 - **exp.sign.remove**: _Access to remove EXPBank signs._
 - **exp.command.use**: _Access to use /xpbank command._
-- **exp.depositxp**: _Access to deposit xp into an account._
-- **exp.withdrawxp**: _Access to withdraw xp from an account._
+- **exp.deposit**: _Access to deposit xp into an account._
+- **exp.withdraw**: _Access to withdraw xp from an account._
 - **exp.givexp**: _Access to give xp to another player._
 - **exp.command.reload**: _Access to reload config files._
 
